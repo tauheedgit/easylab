@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+easylab.db
+easylab.db-shm
+easylab.db-wal
+uploads/
+*.log
+.DS_Store
